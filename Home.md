@@ -1,1 +1,1 @@
-Welcome to the MS-Stenography-Tool wiki!
+Welcome to the MS-Steganography-Tool wiki!
